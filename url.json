@@ -1,10 +1,9 @@
 {
-  "url": "https://qmqgt-31-44-82-226.run.pinggy-free.link",
-  "ready": false,
+  "url": "https://jzxwy-31-44-82-226.run.pinggy-free.link",
+  "ready": true,
   "entry_version": 3,
-  "updated_utc": "2026-11-28T22:41:32.713047+00:00",
+  "updated_utc": "2026-11-28T22:41:43.887728+00:00",
   "access": "viewer password required",
   "transport": "server-owned Pinggy free relay; renewed hourly; owner Mac not required",
-  "requires_owner_Mac_online": false,
-  "message": "The protected viewer is reconnecting. Retrying automatically."
+  "requires_owner_Mac_online": false
 }
