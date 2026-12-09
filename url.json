@@ -1,10 +1,9 @@
 {
-  "url": "https://pnrjg-31-44-82-226.run.pinggy-free.link",
-  "ready": false,
+  "url": "https://ivzev-31-44-82-226.run.pinggy-free.link",
+  "ready": true,
   "entry_version": 3,
-  "updated_utc": "2026-12-09T01:27:59.100642+00:00",
+  "updated_utc": "2026-12-09T01:28:10.437941+00:00",
   "access": "viewer password required",
   "transport": "server-owned Pinggy free relay; renewed hourly; owner Mac not required",
-  "requires_owner_Mac_online": false,
-  "message": "The protected viewer is reconnecting. Retrying automatically."
+  "requires_owner_Mac_online": false
 }
