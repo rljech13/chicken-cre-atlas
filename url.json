@@ -1,10 +1,9 @@
 {
-  "url": "https://cospj-31-44-82-226.run.pinggy-free.link",
-  "ready": false,
+  "url": "https://kndxf-31-44-82-226.run.pinggy-free.link",
+  "ready": true,
   "entry_version": 3,
-  "updated_utc": "2026-12-10T02:12:54.148710+00:00",
+  "updated_utc": "2026-12-10T02:13:07.352121+00:00",
   "access": "viewer password required",
   "transport": "server-owned Pinggy free relay; renewed hourly; owner Mac not required",
-  "requires_owner_Mac_online": false,
-  "message": "The protected viewer is reconnecting. Retrying automatically."
+  "requires_owner_Mac_online": false
 }
