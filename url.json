@@ -1,10 +1,9 @@
 {
-  "url": "https://enhnp-31-44-82-226.run.pinggy-free.link",
-  "ready": false,
+  "url": "https://vasgi-31-44-82-226.run.pinggy-free.link",
+  "ready": true,
   "entry_version": 3,
-  "updated_utc": "2026-12-11T06:29:20.143885+00:00",
+  "updated_utc": "2026-12-11T06:29:31.562966+00:00",
   "access": "viewer password required",
   "transport": "server-owned Pinggy free relay; renewed hourly; owner Mac not required",
-  "requires_owner_Mac_online": false,
-  "message": "The protected viewer is reconnecting. Retrying automatically."
+  "requires_owner_Mac_online": false
 }
