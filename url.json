@@ -1,10 +1,9 @@
 {
-  "url": "https://pcdxq-31-44-82-226.run.pinggy-free.link",
-  "ready": false,
+  "url": "https://ddvbt-31-44-82-226.run.pinggy-free.link",
+  "ready": true,
   "entry_version": 3,
-  "updated_utc": "2026-12-23T08:17:40.180986+00:00",
+  "updated_utc": "2026-12-23T08:17:51.772867+00:00",
   "access": "viewer password required",
   "transport": "server-owned Pinggy free relay; renewed hourly; owner Mac not required",
-  "requires_owner_Mac_online": false,
-  "message": "The protected viewer is reconnecting. Retrying automatically."
+  "requires_owner_Mac_online": false
 }
