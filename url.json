@@ -1,9 +1,10 @@
 {
   "url": "https://efzhv-31-44-82-226.run.pinggy-free.link",
-  "ready": true,
+  "ready": false,
   "entry_version": 3,
-  "updated_utc": "2026-12-27T23:57:47.308719+00:00",
+  "updated_utc": "2026-12-28T00:55:07.257535+00:00",
   "access": "viewer password required",
   "transport": "server-owned Pinggy free relay; renewed hourly; owner Mac not required",
-  "requires_owner_Mac_online": false
+  "requires_owner_Mac_online": false,
+  "message": "The protected viewer is reconnecting. Retrying automatically."
 }
