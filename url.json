@@ -1,9 +1,10 @@
 {
   "url": "https://qbxtk-31-44-82-226.run.pinggy-free.link",
-  "ready": true,
+  "ready": false,
   "entry_version": 3,
-  "updated_utc": "2026-12-31T23:29:05.964842+00:00",
+  "updated_utc": "2027-01-01T00:26:26.328677+00:00",
   "access": "viewer password required",
   "transport": "server-owned Pinggy free relay; renewed hourly; owner Mac not required",
-  "requires_owner_Mac_online": false
+  "requires_owner_Mac_online": false,
+  "message": "The protected viewer is reconnecting. Retrying automatically."
 }
