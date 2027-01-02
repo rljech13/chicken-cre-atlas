@@ -1,10 +1,9 @@
 {
-  "url": "https://csele-31-44-82-226.run.pinggy-free.link",
-  "ready": false,
+  "url": "https://hfuna-31-44-82-226.run.pinggy-free.link",
+  "ready": true,
   "entry_version": 3,
-  "updated_utc": "2027-01-02T14:45:02.840095+00:00",
+  "updated_utc": "2027-01-02T14:45:14.828843+00:00",
   "access": "viewer password required",
   "transport": "server-owned Pinggy free relay; renewed hourly; owner Mac not required",
-  "requires_owner_Mac_online": false,
-  "message": "The protected viewer is reconnecting. Retrying automatically."
+  "requires_owner_Mac_online": false
 }
